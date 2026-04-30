@@ -1,0 +1,9 @@
+source;share/head_follow_controller/hook/pythonpath.ps1
+source;share/head_follow_controller/hook/pythonpath.dsv
+source;share/head_follow_controller/hook/pythonpath.sh
+source;share/head_follow_controller/hook/ament_prefix_path.ps1
+source;share/head_follow_controller/hook/ament_prefix_path.dsv
+source;share/head_follow_controller/hook/ament_prefix_path.sh
+source;../../build/head_follow_controller/share/head_follow_controller/hook/pythonpath_develop.ps1
+source;../../build/head_follow_controller/share/head_follow_controller/hook/pythonpath_develop.dsv
+source;../../build/head_follow_controller/share/head_follow_controller/hook/pythonpath_develop.sh

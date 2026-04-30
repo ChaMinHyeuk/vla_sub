@@ -1,0 +1,1 @@
+/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs/rosidl_generator_py/yolov8_msgs/msg/_bounding_box3_d.py

@@ -1,0 +1,24 @@
+[0.253s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control': AMENT_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs LD_LIBRARY_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/cmh/miniconda3/envs/env_isaaclab/Lib PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/lib/python3.10/site-packages:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control/build --no-deps symlink_data
+[0.360s] running develop
+[0.427s] running egg_info
+[0.427s] creating ats_keyboard_control.egg-info
+[0.427s] writing ats_keyboard_control.egg-info/PKG-INFO
+[0.427s] writing dependency_links to ats_keyboard_control.egg-info/dependency_links.txt
+[0.427s] writing entry points to ats_keyboard_control.egg-info/entry_points.txt
+[0.427s] writing requirements to ats_keyboard_control.egg-info/requires.txt
+[0.427s] writing top-level names to ats_keyboard_control.egg-info/top_level.txt
+[0.427s] writing manifest file 'ats_keyboard_control.egg-info/SOURCES.txt'
+[0.428s] reading manifest file 'ats_keyboard_control.egg-info/SOURCES.txt'
+[0.428s] writing manifest file 'ats_keyboard_control.egg-info/SOURCES.txt'
+[0.429s] running build_ext
+[0.429s] Creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/lib/python3.10/site-packages/ats-keyboard-control.egg-link (link to .)
+[0.429s] Installing keyboard_control script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/lib/ats_keyboard_control
+[0.429s] 
+[0.429s] Installed /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control
+[0.429s] running symlink_data
+[0.429s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/share/ament_index
+[0.429s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/share/ament_index/resource_index
+[0.429s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/share/ament_index/resource_index/packages
+[0.429s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control/resource/ats_keyboard_control -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/share/ament_index/resource_index/packages
+[0.430s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control/package.xml -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/share/ats_keyboard_control
+[0.445s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control' returned '0': AMENT_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs LD_LIBRARY_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/cmh/miniconda3/envs/env_isaaclab/Lib PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/lib/python3.10/site-packages:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control/build --no-deps symlink_data

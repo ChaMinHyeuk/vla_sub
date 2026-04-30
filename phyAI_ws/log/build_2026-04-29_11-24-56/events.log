@@ -1,0 +1,89 @@
+[0.000000] (-) TimerEvent: {}
+[0.001026] (-) JobUnselected: {'identifier': 'ats_keyboard_control'}
+[0.001042] (-) JobUnselected: {'identifier': 'ats_msgs'}
+[0.001050] (-) JobUnselected: {'identifier': 'ats_system1'}
+[0.001057] (-) JobUnselected: {'identifier': 'ats_system2'}
+[0.001064] (-) JobUnselected: {'identifier': 'head_follow_controller'}
+[0.001070] (-) JobUnselected: {'identifier': 'map_info_logger'}
+[0.001076] (-) JobUnselected: {'identifier': 'vision_context_builder'}
+[0.001081] (-) JobUnselected: {'identifier': 'yolov8_bringup'}
+[0.001087] (-) JobUnselected: {'identifier': 'yolov8_msgs'}
+[0.001092] (-) JobUnselected: {'identifier': 'yolov8_ros'}
+[0.001100] (pointcloud_to_laserscan) JobQueued: {'identifier': 'pointcloud_to_laserscan', 'dependencies': OrderedDict()}
+[0.001445] (pointcloud_to_laserscan) JobStarted: {'identifier': 'pointcloud_to_laserscan'}
+[0.006649] (pointcloud_to_laserscan) JobProgress: {'identifier': 'pointcloud_to_laserscan', 'progress': 'cmake'}
+[0.006841] (pointcloud_to_laserscan) Command: {'cmd': ['/usr/bin/cmake', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/src/pointcloud_to_laserscan', '-DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/pointcloud_to_laserscan'], 'cwd': '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/pointcloud_to_laserscan', 'env': OrderedDict([('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/cmh'), ('OLDPWD', '/home/cmh/projects/SpotATS_ws~/phyAI_ws'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('PYTHON_EXECUTABLE', '/usr/bin/python3'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/pointcloud_to_laserscan'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.036584] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.068919] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.072994] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.100006] (-) TimerEvent: {}
+[0.120111] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.126222] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.126404] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.126723] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.128912] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.184519] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.188055] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.188187] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.188399] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.189471] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.200060] (-) TimerEvent: {}
+[0.288635] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.300137] (-) TimerEvent: {}
+[0.347518] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found laser_geometry: 2.4.1 (/opt/ros/humble/share/laser_geometry/cmake)\n'}
+[0.373669] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.375628] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.379327] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.384884] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.391909] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.400211] (-) TimerEvent: {}
+[0.411428] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.412441] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.456614] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.470255] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.490760] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.494213] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.500287] (-) TimerEvent: {}
+[0.534790] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.534966] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.577917] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.578484] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.600385] (-) TimerEvent: {}
+[0.649073] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found message_filters: 4.3.15 (/opt/ros/humble/share/message_filters/cmake)\n'}
+[0.650783] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[0.660727] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[0.690881] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found tf2_sensor_msgs: 0.25.20 (/opt/ros/humble/share/tf2_sensor_msgs/cmake)\n'}
+[0.694493] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.700443] (-) TimerEvent: {}
+[0.758768] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.758957] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/cmh/projects/SpotATS_ws~/phyAI_ws/src/pointcloud_to_laserscan/include>\n'}
+[0.759024] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.761433] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[0.761510] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[0.761963] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.762716] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.763222] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.765024] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.765136] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.765538] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.766775] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.769514] (pointcloud_to_laserscan) StderrLine: {'line': b'CMake Error at CMakeLists.txt:15 (add_library):\n'}
+[0.769630] (pointcloud_to_laserscan) StderrLine: {'line': b'  Target "laserscan_to_pointcloud" links to target\n'}
+[0.769656] (pointcloud_to_laserscan) StderrLine: {'line': b'  "tf2_sensor_msgs::tf2_sensor_msgs" but the target was not found.  Perhaps a\n'}
+[0.769681] (pointcloud_to_laserscan) StderrLine: {'line': b'  find_package() call is missing for an IMPORTED target, or an ALIAS target\n'}
+[0.769707] (pointcloud_to_laserscan) StderrLine: {'line': b'  is missing?\n'}
+[0.769734] (pointcloud_to_laserscan) StderrLine: {'line': b'\n'}
+[0.769760] (pointcloud_to_laserscan) StderrLine: {'line': b'\n'}
+[0.769782] (pointcloud_to_laserscan) StderrLine: {'line': b'CMake Error at CMakeLists.txt:36 (add_library):\n'}
+[0.769805] (pointcloud_to_laserscan) StderrLine: {'line': b'  Target "pointcloud_to_laserscan" links to target\n'}
+[0.769826] (pointcloud_to_laserscan) StderrLine: {'line': b'  "tf2_sensor_msgs::tf2_sensor_msgs" but the target was not found.  Perhaps a\n'}
+[0.769844] (pointcloud_to_laserscan) StderrLine: {'line': b'  find_package() call is missing for an IMPORTED target, or an ALIAS target\n'}
+[0.769862] (pointcloud_to_laserscan) StderrLine: {'line': b'  is missing?\n'}
+[0.769886] (pointcloud_to_laserscan) StderrLine: {'line': b'\n'}
+[0.769909] (pointcloud_to_laserscan) StderrLine: {'line': b'\n'}
+[0.777661] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Generating done\n'}
+[0.778462] (pointcloud_to_laserscan) StderrLine: {'line': b'CMake Generate step failed.  Build files cannot be regenerated correctly.\n'}
+[0.784304] (pointcloud_to_laserscan) CommandEnded: {'returncode': 1}
+[0.795933] (pointcloud_to_laserscan) JobEnded: {'identifier': 'pointcloud_to_laserscan', 'rc': 1}
+[0.800501] (-) TimerEvent: {}
+[0.806353] (-) EventReactorShutdown: {}

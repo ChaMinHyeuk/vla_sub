@@ -1,0 +1,1 @@
+/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs/rosidl_generator_rs/ats_msgs/rust/src/msg/rmw.rs

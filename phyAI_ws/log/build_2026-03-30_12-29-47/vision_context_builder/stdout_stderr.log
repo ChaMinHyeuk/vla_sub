@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating vision_context_builder.egg-info
+writing vision_context_builder.egg-info/PKG-INFO
+writing dependency_links to vision_context_builder.egg-info/dependency_links.txt
+writing entry points to vision_context_builder.egg-info/entry_points.txt
+writing requirements to vision_context_builder.egg-info/requires.txt
+writing top-level names to vision_context_builder.egg-info/top_level.txt
+writing manifest file 'vision_context_builder.egg-info/SOURCES.txt'
+reading manifest file 'vision_context_builder.egg-info/SOURCES.txt'
+writing manifest file 'vision_context_builder.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/lib/python3.10/site-packages/vision-context-builder.egg-link (link to .)
+Installing vision_context_builder_node script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/lib/vision_context_builder
+
+Installed /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder
+running symlink_data
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/share/ament_index
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/share/ament_index/resource_index
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/share/ament_index/resource_index/packages
+symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder/resource/vision_context_builder -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/share/ament_index/resource_index/packages
+symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder/package.xml -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/share/vision_context_builder

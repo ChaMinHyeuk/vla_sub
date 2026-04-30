@@ -1,0 +1,55 @@
+[0.006s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/pointcloud_to_laserscan': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/pointcloud_to_laserscan -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/pointcloud_to_laserscan
+[1.013s] -- The C compiler identification is GNU 11.4.0
+[1.402s] -- The CXX compiler identification is GNU 11.4.0
+[1.408s] -- Detecting C compiler ABI info
+[1.495s] -- Detecting C compiler ABI info - done
+[1.500s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.501s] -- Detecting C compile features
+[1.520s] -- Detecting C compile features - done
+[1.522s] -- Detecting CXX compiler ABI info
+[1.608s] -- Detecting CXX compiler ABI info - done
+[1.612s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.612s] -- Detecting CXX compile features
+[1.612s] -- Detecting CXX compile features - done
+[1.663s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.149s] -- Found Python3: /home/cmh/miniconda3/bin/python3 (found version "3.13.12") found components: Interpreter 
+[2.316s] -- Found laser_geometry: 2.4.1 (/opt/ros/humble/share/laser_geometry/cmake)
+[2.579s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.590s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.608s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.646s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.667s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.751s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.761s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.950s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.964s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.984s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.012s] -- Looking for pthread.h
+[3.120s] -- Looking for pthread.h - found
+[3.120s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.159s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.160s] -- Found Threads: TRUE  
+[3.317s] -- Found message_filters: 4.3.15 (/opt/ros/humble/share/message_filters/cmake)
+[3.320s] -- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)
+[3.341s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[3.430s] -- Found tf2_sensor_msgs: 0.25.20 (/opt/ros/humble/share/tf2_sensor_msgs/cmake)
+[3.435s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.452s] Traceback (most recent call last):
+[3.453s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+[3.453s]     from catkin_pkg.package import parse_package_string
+[3.453s] ModuleNotFoundError: No module named 'catkin_pkg'
+[3.455s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[3.455s]   execute_process(/home/cmh/miniconda3/bin/python3
+[3.455s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[3.455s]   /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/pointcloud_to_laserscan/package.xml
+[3.455s]   /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/pointcloud_to_laserscan/ament_cmake_core/package.cmake)
+[3.455s]   returned error code 1
+[3.455s] Call Stack (most recent call first):
+[3.455s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[3.456s]   /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)
+[3.456s]   CMakeLists.txt:88 (ament_lint_auto_find_test_dependencies)
+[3.456s] 
+[3.456s] [0m
+[3.456s] -- Configuring incomplete, errors occurred!
+[3.456s] See also "/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/pointcloud_to_laserscan/CMakeFiles/CMakeOutput.log".
+[3.461s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/pointcloud_to_laserscan' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/pointcloud_to_laserscan -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/pointcloud_to_laserscan

@@ -1,0 +1,1 @@
+/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs/rosidl_generator_rs/yolov8_msgs/rust/src/lib.rs

@@ -1,0 +1,2 @@
+Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/ats_msgs -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs
+Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs' returned '1': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/ats_msgs -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs

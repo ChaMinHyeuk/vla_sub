@@ -1,0 +1,26 @@
+[0.710s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/head_follow_controller': PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/head_follow_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/head_follow_controller/build --no-deps symlink_data
+[0.824s] running develop
+[0.884s] running egg_info
+[0.885s] creating head_follow_controller.egg-info
+[0.885s] writing head_follow_controller.egg-info/PKG-INFO
+[0.885s] writing dependency_links to head_follow_controller.egg-info/dependency_links.txt
+[0.885s] writing entry points to head_follow_controller.egg-info/entry_points.txt
+[0.885s] writing requirements to head_follow_controller.egg-info/requires.txt
+[0.885s] writing top-level names to head_follow_controller.egg-info/top_level.txt
+[0.885s] writing manifest file 'head_follow_controller.egg-info/SOURCES.txt'
+[0.885s] reading manifest file 'head_follow_controller.egg-info/SOURCES.txt'
+[0.886s] writing manifest file 'head_follow_controller.egg-info/SOURCES.txt'
+[0.886s] running build_ext
+[0.886s] Creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/lib/python3.10/site-packages/head-follow-controller.egg-link (link to .)
+[0.887s] Installing head_follow_controller script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/lib/head_follow_controller
+[0.887s] 
+[0.887s] Installed /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/head_follow_controller
+[0.887s] running symlink_data
+[0.887s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/share/ament_index
+[0.887s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/share/ament_index/resource_index
+[0.887s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/share/ament_index/resource_index/packages
+[0.888s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/head_follow_controller/resource/head_follow_controller -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/share/ament_index/resource_index/packages
+[0.888s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/head_follow_controller/package.xml -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/share/head_follow_controller
+[0.888s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/share/head_follow_controller/launch
+[0.888s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/head_follow_controller/launch/head_follow.launch.py -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/share/head_follow_controller/launch
+[0.908s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/head_follow_controller' returned '0': PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/head_follow_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/head_follow_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/head_follow_controller/build --no-deps symlink_data

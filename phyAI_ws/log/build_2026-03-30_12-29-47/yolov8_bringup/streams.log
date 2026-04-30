@@ -1,0 +1,44 @@
+[0.005s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup': AMENT_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/yolov8_ros/yolov8_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup
+[0.040s] -- The C compiler identification is GNU 11.4.0
+[0.070s] -- The CXX compiler identification is GNU 11.4.0
+[0.073s] -- Detecting C compiler ABI info
+[0.110s] -- Detecting C compiler ABI info - done
+[0.115s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.115s] -- Detecting C compile features
+[0.116s] -- Detecting C compile features - done
+[0.118s] -- Detecting CXX compiler ABI info
+[0.174s] -- Detecting CXX compiler ABI info - done
+[0.179s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.179s] -- Detecting CXX compile features
+[0.180s] -- Detecting CXX compile features - done
+[0.181s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.289s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.339s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.382s] -- Configuring done
+[0.383s] -- Generating done
+[0.384s] -- Build files have been written to: /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup
+[0.386s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup' returned '0': AMENT_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/yolov8_ros/yolov8_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup
+[0.387s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup': AMENT_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup -- -j28 -l28
+[0.418s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup' returned '0': AMENT_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup -- -j28 -l28
+[0.425s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup': AMENT_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup
+[0.431s] -- Install configuration: ""
+[0.431s] -- Execute custom install script
+[0.431s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup//launch/yolov8.launch.py
+[0.436s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup//launch/yolov8_3d.launch.py
+[0.441s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup//launch/yolov9.launch.py
+[0.447s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/ament_index/resource_index/package_run_dependencies/yolov8_bringup
+[0.454s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/ament_index/resource_index/parent_prefix_path/yolov8_bringup
+[0.459s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/environment/ament_prefix_path.sh
+[0.463s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/environment/ament_prefix_path.dsv
+[0.467s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/environment/path.sh
+[0.471s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/environment/path.dsv
+[0.474s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/local_setup.bash
+[0.480s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/local_setup.sh
+[0.486s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/local_setup.zsh
+[0.493s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/local_setup.dsv
+[0.499s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/package.dsv
+[0.506s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/ament_index/resource_index/packages/yolov8_bringup
+[0.513s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/cmake/yolov8_bringupConfig.cmake
+[0.520s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/cmake/yolov8_bringupConfig-version.cmake
+[0.526s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_bringup/share/yolov8_bringup/package.xml
+[0.532s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup' returned '0': AMENT_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_bringup

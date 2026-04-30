@@ -1,0 +1,27 @@
+[0.711s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros': PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros/build --no-deps symlink_data
+[0.840s] running develop
+[0.963s] running egg_info
+[0.963s] creating yolov8_ros.egg-info
+[0.963s] writing yolov8_ros.egg-info/PKG-INFO
+[0.963s] writing dependency_links to yolov8_ros.egg-info/dependency_links.txt
+[0.963s] writing entry points to yolov8_ros.egg-info/entry_points.txt
+[0.963s] writing requirements to yolov8_ros.egg-info/requires.txt
+[0.963s] writing top-level names to yolov8_ros.egg-info/top_level.txt
+[0.964s] writing manifest file 'yolov8_ros.egg-info/SOURCES.txt'
+[0.965s] reading manifest file 'yolov8_ros.egg-info/SOURCES.txt'
+[0.965s] writing manifest file 'yolov8_ros.egg-info/SOURCES.txt'
+[0.966s] running build_ext
+[0.966s] Creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/python3.10/site-packages/yolov8-ros.egg-link (link to .)
+[0.966s] Installing debug_node script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/yolov8_ros
+[0.966s] Installing detect_3d_node script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/yolov8_ros
+[0.966s] Installing tracking_node script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/yolov8_ros
+[0.966s] Installing yolov8_node script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/yolov8_ros
+[0.966s] 
+[0.966s] Installed /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros
+[0.967s] running symlink_data
+[0.967s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/share/ament_index
+[0.967s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/share/ament_index/resource_index
+[0.967s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/share/ament_index/resource_index/packages
+[0.967s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros/resource/yolov8_ros -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/share/ament_index/resource_index/packages
+[0.967s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros/package.xml -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/share/yolov8_ros
+[0.980s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros' returned '0': PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_ros/build --no-deps symlink_data

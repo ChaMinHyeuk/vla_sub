@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating ats_keyboard_control.egg-info
+writing ats_keyboard_control.egg-info/PKG-INFO
+writing dependency_links to ats_keyboard_control.egg-info/dependency_links.txt
+writing entry points to ats_keyboard_control.egg-info/entry_points.txt
+writing requirements to ats_keyboard_control.egg-info/requires.txt
+writing top-level names to ats_keyboard_control.egg-info/top_level.txt
+writing manifest file 'ats_keyboard_control.egg-info/SOURCES.txt'
+reading manifest file 'ats_keyboard_control.egg-info/SOURCES.txt'
+writing manifest file 'ats_keyboard_control.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/lib/python3.10/site-packages/ats-keyboard-control.egg-link (link to .)
+Installing keyboard_control script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/lib/ats_keyboard_control
+
+Installed /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control
+running symlink_data
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/share/ament_index
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/share/ament_index/resource_index
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/share/ament_index/resource_index/packages
+symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control/resource/ats_keyboard_control -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/share/ament_index/resource_index/packages
+symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_keyboard_control/package.xml -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_keyboard_control/share/ats_keyboard_control

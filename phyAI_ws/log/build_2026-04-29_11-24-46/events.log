@@ -1,0 +1,54 @@
+[0.000000] (-) TimerEvent: {}
+[0.000281] (-) JobUnselected: {'identifier': 'ats_keyboard_control'}
+[0.000402] (-) JobUnselected: {'identifier': 'ats_msgs'}
+[0.000458] (-) JobUnselected: {'identifier': 'ats_system1'}
+[0.000500] (-) JobUnselected: {'identifier': 'ats_system2'}
+[0.000513] (-) JobUnselected: {'identifier': 'head_follow_controller'}
+[0.000520] (-) JobUnselected: {'identifier': 'map_info_logger'}
+[0.000527] (-) JobUnselected: {'identifier': 'vision_context_builder'}
+[0.000533] (-) JobUnselected: {'identifier': 'yolov8_bringup'}
+[0.000539] (-) JobUnselected: {'identifier': 'yolov8_msgs'}
+[0.000545] (-) JobUnselected: {'identifier': 'yolov8_ros'}
+[0.000552] (pointcloud_to_laserscan) JobQueued: {'identifier': 'pointcloud_to_laserscan', 'dependencies': OrderedDict()}
+[0.000560] (pointcloud_to_laserscan) JobStarted: {'identifier': 'pointcloud_to_laserscan'}
+[0.004000] (pointcloud_to_laserscan) JobProgress: {'identifier': 'pointcloud_to_laserscan', 'progress': 'cmake'}
+[0.004391] (pointcloud_to_laserscan) Command: {'cmd': ['/usr/bin/cmake', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/src/pointcloud_to_laserscan', '-DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/pointcloud_to_laserscan'], 'cwd': '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/pointcloud_to_laserscan', 'env': OrderedDict([('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/cmh'), ('OLDPWD', '/home/cmh/projects/SpotATS_ws~/phyAI_ws'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('AMENT_PYTHON_EXECUTABLE', '/usr/bin/python3'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/pointcloud_to_laserscan'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.011593] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.086045] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found laser_geometry: 2.4.1 (/opt/ros/humble/share/laser_geometry/cmake)\n'}
+[0.099905] (-) TimerEvent: {}
+[0.109259] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.111163] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.115892] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.122210] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.132042] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.147552] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.148110] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.199163] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.199959] (-) TimerEvent: {}
+[0.243299] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found message_filters: 4.3.15 (/opt/ros/humble/share/message_filters/cmake)\n'}
+[0.244686] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[0.252942] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[0.278512] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found tf2_sensor_msgs: 0.25.20 (/opt/ros/humble/share/tf2_sensor_msgs/cmake)\n'}
+[0.281632] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.295376] (pointcloud_to_laserscan) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[0.296485] (pointcloud_to_laserscan) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>\n'}
+[0.296549] (pointcloud_to_laserscan) StderrLine: {'line': b'    from catkin_pkg.package import parse_package_string\n'}
+[0.296602] (pointcloud_to_laserscan) StderrLine: {'line': b"ModuleNotFoundError: No module named 'catkin_pkg'\n"}
+[0.298832] (pointcloud_to_laserscan) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[0.298925] (pointcloud_to_laserscan) StderrLine: {'line': b'  execute_process(/home/cmh/miniconda3/bin/python3\n'}
+[0.298977] (pointcloud_to_laserscan) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[0.299025] (pointcloud_to_laserscan) StderrLine: {'line': b'  /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/pointcloud_to_laserscan/package.xml\n'}
+[0.299073] (pointcloud_to_laserscan) StderrLine: {'line': b'  /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/pointcloud_to_laserscan/ament_cmake_core/package.cmake)\n'}
+[0.299120] (pointcloud_to_laserscan) StderrLine: {'line': b'  returned error code 1\n'}
+[0.299174] (pointcloud_to_laserscan) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.299222] (pointcloud_to_laserscan) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[0.299269] (pointcloud_to_laserscan) StderrLine: {'line': b'  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)\n'}
+[0.299315] (pointcloud_to_laserscan) StderrLine: {'line': b'  CMakeLists.txt:88 (ament_lint_auto_find_test_dependencies)\n'}
+[0.299362] (pointcloud_to_laserscan) StderrLine: {'line': b'\n'}
+[0.299407] (pointcloud_to_laserscan) StderrLine: {'line': b'\n'}
+[0.299453] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.299509] (pointcloud_to_laserscan) StdoutLine: {'line': b'See also "/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/pointcloud_to_laserscan/CMakeFiles/CMakeOutput.log".\n'}
+[0.300019] (-) TimerEvent: {}
+[0.303432] (pointcloud_to_laserscan) CommandEnded: {'returncode': 1}
+[0.316340] (pointcloud_to_laserscan) JobEnded: {'identifier': 'pointcloud_to_laserscan', 'rc': 1}
+[0.326662] (-) EventReactorShutdown: {}

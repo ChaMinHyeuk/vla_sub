@@ -1,0 +1,1 @@
+/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs/rosidl_generator_c/yolov8_msgs/msg/detail/detection__struct.h

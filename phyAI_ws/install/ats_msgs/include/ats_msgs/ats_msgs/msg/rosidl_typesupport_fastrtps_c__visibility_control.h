@@ -1,0 +1,1 @@
+/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs/rosidl_typesupport_fastrtps_c/ats_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h

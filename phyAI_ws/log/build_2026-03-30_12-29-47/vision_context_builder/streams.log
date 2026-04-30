@@ -1,0 +1,24 @@
+[0.260s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder': AMENT_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs LD_LIBRARY_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/cmh/miniconda3/envs/env_isaaclab/Lib PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/lib/python3.10/site-packages:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder/build --no-deps symlink_data
+[0.367s] running develop
+[0.428s] running egg_info
+[0.428s] creating vision_context_builder.egg-info
+[0.428s] writing vision_context_builder.egg-info/PKG-INFO
+[0.428s] writing dependency_links to vision_context_builder.egg-info/dependency_links.txt
+[0.428s] writing entry points to vision_context_builder.egg-info/entry_points.txt
+[0.428s] writing requirements to vision_context_builder.egg-info/requires.txt
+[0.428s] writing top-level names to vision_context_builder.egg-info/top_level.txt
+[0.428s] writing manifest file 'vision_context_builder.egg-info/SOURCES.txt'
+[0.429s] reading manifest file 'vision_context_builder.egg-info/SOURCES.txt'
+[0.429s] writing manifest file 'vision_context_builder.egg-info/SOURCES.txt'
+[0.430s] running build_ext
+[0.430s] Creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/lib/python3.10/site-packages/vision-context-builder.egg-link (link to .)
+[0.430s] Installing vision_context_builder_node script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/lib/vision_context_builder
+[0.430s] 
+[0.430s] Installed /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder
+[0.430s] running symlink_data
+[0.430s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/share/ament_index
+[0.430s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/share/ament_index/resource_index
+[0.430s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/share/ament_index/resource_index/packages
+[0.430s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder/resource/vision_context_builder -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/share/ament_index/resource_index/packages
+[0.430s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder/package.xml -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/share/vision_context_builder
+[0.441s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder' returned '0': AMENT_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs LD_LIBRARY_PATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/cmh/miniconda3/envs/env_isaaclab/Lib PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/vision_context_builder/lib/python3.10/site-packages:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/vision_context_builder/build --no-deps symlink_data

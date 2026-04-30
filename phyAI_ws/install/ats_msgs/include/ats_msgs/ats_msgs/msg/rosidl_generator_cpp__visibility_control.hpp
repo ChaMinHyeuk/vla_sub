@@ -1,0 +1,1 @@
+/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs/rosidl_generator_cpp/ats_msgs/msg/rosidl_generator_cpp__visibility_control.hpp

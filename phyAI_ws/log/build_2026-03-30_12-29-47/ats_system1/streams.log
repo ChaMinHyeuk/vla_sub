@@ -1,0 +1,24 @@
+[0.712s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system1': PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system1/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system1/build --no-deps symlink_data
+[0.820s] running develop
+[0.880s] running egg_info
+[0.881s] creating ats_system1.egg-info
+[0.881s] writing ats_system1.egg-info/PKG-INFO
+[0.881s] writing dependency_links to ats_system1.egg-info/dependency_links.txt
+[0.881s] writing entry points to ats_system1.egg-info/entry_points.txt
+[0.881s] writing requirements to ats_system1.egg-info/requires.txt
+[0.881s] writing top-level names to ats_system1.egg-info/top_level.txt
+[0.881s] writing manifest file 'ats_system1.egg-info/SOURCES.txt'
+[0.882s] reading manifest file 'ats_system1.egg-info/SOURCES.txt'
+[0.882s] writing manifest file 'ats_system1.egg-info/SOURCES.txt'
+[0.883s] running build_ext
+[0.883s] Creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system1/lib/python3.10/site-packages/ats-system1.egg-link (link to .)
+[0.883s] Installing system1_executor_node script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system1/lib/ats_system1
+[0.883s] 
+[0.883s] Installed /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system1
+[0.883s] running symlink_data
+[0.883s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system1/share/ament_index
+[0.883s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system1/share/ament_index/resource_index
+[0.883s] creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system1/share/ament_index/resource_index/packages
+[0.883s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system1/resource/ats_system1 -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system1/share/ament_index/resource_index/packages
+[0.883s] symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system1/package.xml -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system1/share/ats_system1
+[0.897s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system1' returned '0': PYTHONPATH=/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system1/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system1/build --no-deps symlink_data

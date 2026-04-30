@@ -1,0 +1,259 @@
+[0.015s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/ats_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs
+[0.466s] -- The C compiler identification is GNU 11.4.0
+[0.466s] -- The CXX compiler identification is GNU 11.4.0
+[0.466s] -- Detecting C compiler ABI info
+[0.466s] -- Detecting C compiler ABI info - done
+[0.466s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.466s] -- Detecting C compile features
+[0.466s] -- Detecting C compile features - done
+[0.466s] -- Detecting CXX compiler ABI info
+[0.466s] -- Detecting CXX compiler ABI info - done
+[0.466s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.466s] -- Detecting CXX compile features
+[0.466s] -- Detecting CXX compile features - done
+[0.466s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.466s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.466s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.466s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.466s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.466s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.467s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.467s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.486s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.578s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.719s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.735s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.736s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.752s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.752s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.752s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.752s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.767s] -- Found PythonExtra: .so  
+[0.829s] -- Configuring done
+[0.842s] -- Generating done
+[0.847s] -- Build files have been written to: /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs
+[0.851s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/ats_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs
+[0.852s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs -- -j28 -l28
+[0.880s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.887s] [  6%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[0.887s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.894s] [  6%] Built target ament_cmake_python_symlink_ats_msgs
+[0.996s] running egg_info
+[0.996s] creating ats_msgs.egg-info
+[0.996s] writing ats_msgs.egg-info/PKG-INFO
+[0.996s] writing dependency_links to ats_msgs.egg-info/dependency_links.txt
+[0.996s] writing top-level names to ats_msgs.egg-info/top_level.txt
+[0.996s] writing manifest file 'ats_msgs.egg-info/SOURCES.txt'
+[0.997s] reading manifest file 'ats_msgs.egg-info/SOURCES.txt'
+[0.997s] writing manifest file 'ats_msgs.egg-info/SOURCES.txt'
+[1.010s] [  6%] Built target ament_cmake_python_build_ats_msgs_egg
+[1.016s] [  6%] Built target ats_msgs__rs
+[1.047s] [  6%] Built target ats_msgs__cpp
+[1.055s] [ 12%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.055s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.055s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.061s] [ 14%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_generator_c.dir/rosidl_generator_c/ats_msgs/msg/detail/plan_command__functions.c.o[0m
+[1.062s] [ 16%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_generator_c.dir/rosidl_generator_c/ats_msgs/msg/detail/ats_state__functions.c.o[0m
+[1.062s] [ 18%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_generator_c.dir/rosidl_generator_c/ats_msgs/msg/detail/replan_request__functions.c.o[0m
+[1.094s] [ 20%] [32m[1mLinking C shared library libats_msgs__rosidl_generator_c.so[0m
+[1.120s] [ 20%] Built target ats_msgs__rosidl_generator_c
+[1.124s] [ 22%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.127s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.127s] [ 27%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.197s] [ 29%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ats_msgs/msg/detail/ats_state__type_support.cpp.o[0m
+[1.199s] [ 33%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ats_msgs/msg/detail/replan_request__type_support.cpp.o[0m
+[1.199s] [ 33%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ats_msgs/msg/detail/plan_command__type_support.cpp.o[0m
+[1.209s] [ 39%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ats_msgs/msg/detail/dds_fastrtps/plan_command__type_support.cpp.o[0m
+[1.209s] [ 39%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ats_msgs/msg/detail/dds_fastrtps/ats_state__type_support.cpp.o[0m
+[1.209s] [ 39%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ats_msgs/msg/detail/dds_fastrtps/replan_request__type_support.cpp.o[0m
+[1.250s] [ 41%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ats_msgs/msg/plan_command__type_support.cpp.o[0m
+[1.252s] [ 45%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ats_msgs/msg/ats_state__type_support.cpp.o[0m
+[1.252s] [ 45%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ats_msgs/msg/replan_request__type_support.cpp.o[0m
+[1.266s] [ 50%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ats_msgs/msg/ats_state__type_support.cpp.o[0m
+[1.266s] [ 50%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ats_msgs/msg/replan_request__type_support.cpp.o[0m
+[1.268s] [ 52%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ats_msgs/msg/plan_command__type_support.cpp.o[0m
+[1.268s] [ 54%] [32m[1mLinking CXX shared library libats_msgs__rosidl_typesupport_c.so[0m
+[1.285s] [ 56%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ats_msgs/msg/detail/plan_command__type_support.c.o[0m
+[1.286s] [ 58%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ats_msgs/msg/detail/replan_request__type_support.c.o[0m
+[1.286s] [ 60%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ats_msgs/msg/detail/ats_state__type_support.c.o[0m
+[1.296s] [ 60%] Built target ats_msgs__rosidl_typesupport_c
+[1.307s] [ 62%] [32m[1mLinking C shared library libats_msgs__rosidl_typesupport_introspection_c.so[0m
+[1.326s] [ 62%] Built target ats_msgs__rosidl_typesupport_introspection_c
+[1.338s] [ 64%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ats_msgs/msg/detail/plan_command__type_support_c.cpp.o[0m
+[1.339s] [ 66%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ats_msgs/msg/detail/ats_state__type_support_c.cpp.o[0m
+[1.339s] [ 68%] [32mBuilding CXX object CMakeFiles/ats_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ats_msgs/msg/detail/replan_request__type_support_c.cpp.o[0m
+[1.455s] [ 70%] [32m[1mLinking CXX shared library libats_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[1.460s] [ 72%] [32m[1mLinking CXX shared library libats_msgs__rosidl_typesupport_cpp.so[0m
+[1.478s] [ 72%] Built target ats_msgs__rosidl_typesupport_cpp
+[1.498s] [ 72%] Built target ats_msgs__rosidl_typesupport_introspection_cpp
+[1.505s] [ 75%] [32m[1mLinking CXX shared library libats_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[1.551s] [ 75%] Built target ats_msgs__rosidl_typesupport_fastrtps_cpp
+[1.597s] [ 77%] [32m[1mLinking CXX shared library libats_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[1.635s] [ 77%] Built target ats_msgs__rosidl_typesupport_fastrtps_c
+[1.647s] [ 77%] Built target ats_msgs
+[1.658s] [ 79%] [34m[1mGenerating Python code for ROS interfaces[0m
+[1.985s] [ 79%] Built target ats_msgs__py
+[2.008s] [ 83%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_generator_py.dir/rosidl_generator_py/ats_msgs/msg/_ats_state_s.c.o[0m
+[2.008s] [ 83%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_generator_py.dir/rosidl_generator_py/ats_msgs/msg/_plan_command_s.c.o[0m
+[2.010s] [ 85%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_generator_py.dir/rosidl_generator_py/ats_msgs/msg/_replan_request_s.c.o[0m
+[2.107s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/ats_msgs/libats_msgs__rosidl_generator_py.so[0m
+[2.136s] [ 87%] Built target ats_msgs__rosidl_generator_py
+[2.154s] [ 89%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/ats_msgs/_ats_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[2.159s] [ 91%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/ats_msgs/_ats_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[2.164s] [ 93%] [32mBuilding C object CMakeFiles/ats_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/ats_msgs/_ats_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.236s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/ats_msgs/ats_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.239s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/ats_msgs/ats_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.245s] [100%] [32m[1mLinking C shared library rosidl_generator_py/ats_msgs/ats_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.273s] [100%] Built target ats_msgs__rosidl_typesupport_fastrtps_c__pyext
+[2.274s] [100%] Built target ats_msgs__rosidl_typesupport_introspection_c__pyext
+[2.295s] [100%] Built target ats_msgs__rosidl_typesupport_c__pyext
+[2.307s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs -- -j28 -l28
+[2.307s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs
+[2.328s] -- Install configuration: ""
+[2.328s] -- Execute custom install script
+[2.328s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ament_index/resource_index/rosidl_interfaces/ats_msgs
+[2.337s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/ats_state.h
+[2.344s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__functions.h
+[2.351s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__struct.h
+[2.357s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__type_support.h
+[2.362s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__functions.h
+[2.367s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__struct.h
+[2.371s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__type_support.h
+[2.375s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__functions.h
+[2.380s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__struct.h
+[2.385s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__type_support.h
+[2.389s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/plan_command.h
+[2.395s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/replan_request.h
+[2.399s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/rosidl_generator_c__visibility_control.h
+[2.404s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/environment/library_path.sh
+[2.408s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/environment/library_path.dsv
+[2.415s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__rosidl_typesupport_fastrtps_c.h
+[2.421s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__rosidl_typesupport_fastrtps_c.h
+[2.426s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__rosidl_typesupport_fastrtps_c.h
+[2.432s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.438s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__rosidl_typesupport_introspection_c.h
+[2.444s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__rosidl_typesupport_introspection_c.h
+[2.447s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__rosidl_typesupport_introspection_c.h
+[2.451s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.456s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/ats_state.hpp
+[2.461s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__builder.hpp
+[2.467s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__struct.hpp
+[2.471s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__traits.hpp
+[2.476s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__type_support.hpp
+[2.480s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__builder.hpp
+[2.484s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__struct.hpp
+[2.488s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__traits.hpp
+[2.492s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__type_support.hpp
+[2.496s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__builder.hpp
+[2.502s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__struct.hpp
+[2.506s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__traits.hpp
+[2.509s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__type_support.hpp
+[2.514s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/plan_command.hpp
+[2.518s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/replan_request.hpp
+[2.524s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.528s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__rosidl_typesupport_fastrtps_cpp.hpp
+[2.533s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__rosidl_typesupport_fastrtps_cpp.hpp
+[2.538s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__rosidl_typesupport_fastrtps_cpp.hpp
+[2.541s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.546s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/ats_state__rosidl_typesupport_introspection_cpp.hpp
+[2.551s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/plan_command__rosidl_typesupport_introspection_cpp.hpp
+[2.555s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/include/ats_msgs/ats_msgs/msg/detail/replan_request__rosidl_typesupport_introspection_cpp.hpp
+[2.560s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/environment/pythonpath.sh
+[2.564s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/environment/pythonpath.dsv
+[2.567s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs-0.0.1-py3.10.egg-info/PKG-INFO
+[2.573s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs-0.0.1-py3.10.egg-info/SOURCES.txt
+[2.576s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs-0.0.1-py3.10.egg-info/dependency_links.txt
+[2.581s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs-0.0.1-py3.10.egg-info/top_level.txt
+[2.586s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/__init__.py
+[2.590s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/_ats_msgs_s.ep.rosidl_typesupport_c.c
+[2.594s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/_ats_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.599s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/_ats_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[2.603s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/ats_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.607s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/ats_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.612s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/ats_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.617s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/libats_msgs__rosidl_generator_py.so
+[2.622s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/__init__.py
+[2.627s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/_ats_state.py
+[2.631s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/_ats_state_s.c
+[2.636s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/_plan_command.py
+[2.640s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/_plan_command_s.c
+[2.645s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/_replan_request.py
+[2.648s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/_replan_request_s.c
+[2.653s] -- Up-to-date symlink: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/ats_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.654s] -- Up-to-date symlink: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/ats_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.654s] -- Up-to-date symlink: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/ats_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.654s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ament_index/resource_index/rust_packages/ats_msgs
+[2.659s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/rust/Cargo.toml
+[2.664s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/rust/build.rs
+[2.668s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/rust/src/lib.rs
+[2.672s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/rust/src/msg.rs
+[2.678s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/rust/src/msg/rmw.rs
+[2.682s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/msg/AtsState.idl
+[2.688s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/msg/PlanCommand.idl
+[2.692s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/msg/ReplanRequest.idl
+[2.696s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/msg/AtsState.msg
+[2.701s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/msg/PlanCommand.msg
+[2.706s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/msg/ReplanRequest.msg
+[2.711s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ament_index/resource_index/package_run_dependencies/ats_msgs
+[2.716s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ament_index/resource_index/parent_prefix_path/ats_msgs
+[2.721s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/environment/ament_prefix_path.sh
+[2.725s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/environment/ament_prefix_path.dsv
+[2.729s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/environment/path.sh
+[2.734s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/environment/path.dsv
+[2.737s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/local_setup.bash
+[2.742s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/local_setup.sh
+[2.745s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/local_setup.zsh
+[2.749s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/local_setup.dsv
+[2.753s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/package.dsv
+[2.757s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ament_index/resource_index/packages/ats_msgs
+[2.761s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/rosidl_cmake-extras.cmake
+[2.766s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.771s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.774s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[2.778s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[2.781s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.785s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.788s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ats_msgsConfig.cmake
+[2.792s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ats_msgsConfig-version.cmake
+[2.797s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/package.xml
+[2.801s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_generator_c.so
+[2.801s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_generator_c.so" to ""
+[2.801s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_fastrtps_c.so
+[2.801s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[2.801s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_introspection_c.so
+[2.801s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_introspection_c.so" to ""
+[2.801s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_c.so
+[2.801s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_c.so" to ""
+[2.801s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_fastrtps_cpp.so
+[2.801s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[2.801s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_introspection_cpp.so
+[2.801s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[2.801s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_cpp.so
+[2.802s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_typesupport_cpp.so" to ""
+[2.819s] Listing '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs'...
+[2.819s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/__init__.py'...
+[2.819s] Listing '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg'...
+[2.819s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/__init__.py'...
+[2.819s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/_ats_state.py'...
+[2.819s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/_plan_command.py'...
+[2.819s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/local/lib/python3.10/dist-packages/ats_msgs/msg/_replan_request.py'...
+[2.821s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_generator_py.so
+[2.821s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/lib/libats_msgs__rosidl_generator_py.so" to ""
+[2.821s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/export_ats_msgs__rosidl_generator_cExport.cmake
+[2.821s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/export_ats_msgs__rosidl_generator_cExport-noconfig.cmake
+[2.821s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/export_ats_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[2.821s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/export_ats_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.821s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ats_msgs__rosidl_typesupport_introspection_cExport.cmake
+[2.821s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ats_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.821s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ats_msgs__rosidl_typesupport_cExport.cmake
+[2.821s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ats_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[2.821s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/export_ats_msgs__rosidl_generator_cppExport.cmake
+[2.822s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/export_ats_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.822s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/export_ats_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.822s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ats_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[2.822s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ats_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.822s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ats_msgs__rosidl_typesupport_cppExport.cmake
+[2.822s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/ats_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[2.822s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/export_ats_msgs__rosidl_generator_pyExport.cmake
+[2.822s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_msgs/share/ats_msgs/cmake/export_ats_msgs__rosidl_generator_pyExport-noconfig.cmake
+[2.823s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs

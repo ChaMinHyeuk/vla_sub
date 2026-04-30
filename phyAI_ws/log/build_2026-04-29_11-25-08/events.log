@@ -1,0 +1,144 @@
+[0.000000] (-) TimerEvent: {}
+[0.000321] (-) JobUnselected: {'identifier': 'ats_keyboard_control'}
+[0.000413] (-) JobUnselected: {'identifier': 'ats_msgs'}
+[0.000442] (-) JobUnselected: {'identifier': 'ats_system1'}
+[0.000449] (-) JobUnselected: {'identifier': 'ats_system2'}
+[0.000455] (-) JobUnselected: {'identifier': 'examples_tf2_py'}
+[0.000462] (-) JobUnselected: {'identifier': 'geometry2'}
+[0.000470] (-) JobUnselected: {'identifier': 'head_follow_controller'}
+[0.000478] (-) JobUnselected: {'identifier': 'map_info_logger'}
+[0.000485] (-) JobUnselected: {'identifier': 'pointcloud_to_laserscan'}
+[0.000492] (-) JobUnselected: {'identifier': 'test_tf2'}
+[0.000498] (-) JobUnselected: {'identifier': 'tf2'}
+[0.000507] (-) JobUnselected: {'identifier': 'tf2_bullet'}
+[0.000515] (-) JobUnselected: {'identifier': 'tf2_eigen'}
+[0.000524] (-) JobUnselected: {'identifier': 'tf2_eigen_kdl'}
+[0.000533] (-) JobUnselected: {'identifier': 'tf2_geometry_msgs'}
+[0.000542] (-) JobUnselected: {'identifier': 'tf2_kdl'}
+[0.000551] (-) JobUnselected: {'identifier': 'tf2_msgs'}
+[0.000561] (-) JobUnselected: {'identifier': 'tf2_py'}
+[0.000566] (-) JobUnselected: {'identifier': 'tf2_ros'}
+[0.000572] (-) JobUnselected: {'identifier': 'tf2_ros_py'}
+[0.000580] (-) JobUnselected: {'identifier': 'tf2_tools'}
+[0.000588] (-) JobUnselected: {'identifier': 'vision_context_builder'}
+[0.000594] (-) JobUnselected: {'identifier': 'yolov8_bringup'}
+[0.000601] (-) JobUnselected: {'identifier': 'yolov8_msgs'}
+[0.000608] (-) JobUnselected: {'identifier': 'yolov8_ros'}
+[0.000618] (tf2_sensor_msgs) JobQueued: {'identifier': 'tf2_sensor_msgs', 'dependencies': OrderedDict([('tf2', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/tf2'), ('tf2_msgs', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/tf2_msgs'), ('tf2_py', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/tf2_py'), ('tf2_ros', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/tf2_ros'), ('tf2_ros_py', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/tf2_ros_py'), ('tf2_geometry_msgs', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/tf2_geometry_msgs')])}
+[0.000637] (tf2_sensor_msgs) JobStarted: {'identifier': 'tf2_sensor_msgs'}
+[0.005768] (tf2_sensor_msgs) JobProgress: {'identifier': 'tf2_sensor_msgs', 'progress': 'cmake'}
+[0.005946] (tf2_sensor_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/src/geometry2/tf2_sensor_msgs', '-DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/tf2_sensor_msgs'], 'cwd': '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/tf2_sensor_msgs', 'env': OrderedDict([('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/cmh'), ('OLDPWD', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/tf2_sensor_msgs'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.036231] (tf2_sensor_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.068993] (tf2_sensor_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.073837] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099875] (-) TimerEvent: {}
+[0.109380] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.114751] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.114852] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.115043] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.116468] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.154606] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.158176] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.158327] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.158561] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.199951] (-) TimerEvent: {}
+[0.232206] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.232960] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[0.236166] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[0.236673] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.300036] (-) TimerEvent: {}
+[0.302109] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.305550] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.311581] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.317909] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.325524] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.355593] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.369168] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)\n'}
+[0.374866] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[0.400126] (-) TimerEvent: {}
+[0.407626] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.408758] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.452341] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.466014] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.490892] (tf2_sensor_msgs) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.494438] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.500185] (-) TimerEvent: {}
+[0.543410] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.543612] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.588812] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.589423] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.600294] (-) TimerEvent: {}
+[0.700543] (-) TimerEvent: {}
+[0.707726] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.14 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[0.709367] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.718212] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[0.777735] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.800629] (-) TimerEvent: {}
+[0.900890] (-) TimerEvent: {}
+[1.001193] (-) TimerEvent: {}
+[1.101417] (-) TimerEvent: {}
+[1.201601] (-) TimerEvent: {}
+[1.301786] (-) TimerEvent: {}
+[1.401962] (-) TimerEvent: {}
+[1.500404] (tf2_sensor_msgs) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[1.502013] (-) TimerEvent: {}
+[1.511286] (tf2_sensor_msgs) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.511951] (tf2_sensor_msgs) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.512082] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/cmh/projects/SpotATS_ws~/phyAI_ws/src/geometry2/tf2_sensor_msgs/include>;/home/cmh/projects/SpotATS_ws~/phyAI_ws/src/geometry2/tf2_sensor_msgs/include\n'}
+[1.512185] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.512628] (tf2_sensor_msgs) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[1.512700] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[1.512859] (tf2_sensor_msgs) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.513104] (tf2_sensor_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.513312] (tf2_sensor_msgs) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.513832] (tf2_sensor_msgs) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.513902] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.514091] (tf2_sensor_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.515452] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.518160] (tf2_sensor_msgs) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):\n'}
+[1.518305] (tf2_sensor_msgs) StderrLine: {'line': b'  Target "test_tf2_sensor_msgs_cpp" links to target\n'}
+[1.518368] (tf2_sensor_msgs) StderrLine: {'line': b'  "geometry_msgs::geometry_msgs" but the target was not found.  Perhaps a\n'}
+[1.518472] (tf2_sensor_msgs) StderrLine: {'line': b'  find_package() call is missing for an IMPORTED target, or an ALIAS target\n'}
+[1.518539] (tf2_sensor_msgs) StderrLine: {'line': b'  is missing?\n'}
+[1.518577] (tf2_sensor_msgs) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.518610] (tf2_sensor_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)\n'}
+[1.518654] (tf2_sensor_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)\n'}
+[1.518693] (tf2_sensor_msgs) StderrLine: {'line': b'  CMakeLists.txt:69 (ament_add_gtest)\n'}
+[1.518724] (tf2_sensor_msgs) StderrLine: {'line': b'\n'}
+[1.518761] (tf2_sensor_msgs) StderrLine: {'line': b'\n'}
+[1.518798] (tf2_sensor_msgs) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):\n'}
+[1.518826] (tf2_sensor_msgs) StderrLine: {'line': b'  Target "test_tf2_sensor_msgs_cpp" links to target\n'}
+[1.518844] (tf2_sensor_msgs) StderrLine: {'line': b'  "sensor_msgs::sensor_msgs" but the target was not found.  Perhaps a\n'}
+[1.518862] (tf2_sensor_msgs) StderrLine: {'line': b'  find_package() call is missing for an IMPORTED target, or an ALIAS target\n'}
+[1.518879] (tf2_sensor_msgs) StderrLine: {'line': b'  is missing?\n'}
+[1.518897] (tf2_sensor_msgs) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.518915] (tf2_sensor_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)\n'}
+[1.518935] (tf2_sensor_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)\n'}
+[1.518953] (tf2_sensor_msgs) StderrLine: {'line': b'  CMakeLists.txt:69 (ament_add_gtest)\n'}
+[1.518970] (tf2_sensor_msgs) StderrLine: {'line': b'\n'}
+[1.518988] (tf2_sensor_msgs) StderrLine: {'line': b'\n'}
+[1.519070] (tf2_sensor_msgs) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):\n'}
+[1.519128] (tf2_sensor_msgs) StderrLine: {'line': b'  Target "test_imu_transforms" links to target "geometry_msgs::geometry_msgs"\n'}
+[1.519152] (tf2_sensor_msgs) StderrLine: {'line': b'  but the target was not found.  Perhaps a find_package() call is missing for\n'}
+[1.519172] (tf2_sensor_msgs) StderrLine: {'line': b'  an IMPORTED target, or an ALIAS target is missing?\n'}
+[1.519191] (tf2_sensor_msgs) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.519210] (tf2_sensor_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)\n'}
+[1.519228] (tf2_sensor_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)\n'}
+[1.519246] (tf2_sensor_msgs) StderrLine: {'line': b'  CMakeLists.txt:87 (ament_add_gtest)\n'}
+[1.519265] (tf2_sensor_msgs) StderrLine: {'line': b'\n'}
+[1.519284] (tf2_sensor_msgs) StderrLine: {'line': b'\n'}
+[1.519308] (tf2_sensor_msgs) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):\n'}
+[1.519326] (tf2_sensor_msgs) StderrLine: {'line': b'  Target "test_imu_transforms" links to target "sensor_msgs::sensor_msgs" but\n'}
+[1.519344] (tf2_sensor_msgs) StderrLine: {'line': b'  the target was not found.  Perhaps a find_package() call is missing for an\n'}
+[1.519362] (tf2_sensor_msgs) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[1.519379] (tf2_sensor_msgs) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.519397] (tf2_sensor_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)\n'}
+[1.519415] (tf2_sensor_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)\n'}
+[1.519433] (tf2_sensor_msgs) StderrLine: {'line': b'  CMakeLists.txt:87 (ament_add_gtest)\n'}
+[1.519450] (tf2_sensor_msgs) StderrLine: {'line': b'\n'}
+[1.519468] (tf2_sensor_msgs) StderrLine: {'line': b'\n'}
+[1.524437] (tf2_sensor_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[1.525272] (tf2_sensor_msgs) StderrLine: {'line': b'CMake Generate step failed.  Build files cannot be regenerated correctly.\n'}
+[1.530785] (tf2_sensor_msgs) CommandEnded: {'returncode': 1}
+[1.542801] (tf2_sensor_msgs) JobEnded: {'identifier': 'tf2_sensor_msgs', 'rc': 1}
+[1.553126] (-) EventReactorShutdown: {}

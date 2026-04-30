@@ -1,0 +1,1 @@
+/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs/rosidl_generator_cpp/yolov8_msgs/msg/detail/pose2_d__traits.hpp

@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating map_info_logger.egg-info
+writing map_info_logger.egg-info/PKG-INFO
+writing dependency_links to map_info_logger.egg-info/dependency_links.txt
+writing entry points to map_info_logger.egg-info/entry_points.txt
+writing requirements to map_info_logger.egg-info/requires.txt
+writing top-level names to map_info_logger.egg-info/top_level.txt
+writing manifest file 'map_info_logger.egg-info/SOURCES.txt'
+reading manifest file 'map_info_logger.egg-info/SOURCES.txt'
+writing manifest file 'map_info_logger.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/map_info_logger/lib/python3.10/site-packages/map-info-logger.egg-link (link to .)
+Installing map_info_logger script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/map_info_logger/lib/map_info_logger
+
+Installed /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/map_info_logger
+running symlink_data
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/map_info_logger/share/ament_index
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/map_info_logger/share/ament_index/resource_index
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/map_info_logger/share/ament_index/resource_index/packages
+symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/map_info_logger/resource/map_info_logger -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/map_info_logger/share/ament_index/resource_index/packages
+symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/map_info_logger/package.xml -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/map_info_logger/share/map_info_logger

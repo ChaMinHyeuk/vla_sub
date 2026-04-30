@@ -1,0 +1,494 @@
+[0.014s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/yolov8_ros/yolov8_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs
+[0.464s] -- The C compiler identification is GNU 11.4.0
+[0.465s] -- The CXX compiler identification is GNU 11.4.0
+[0.465s] -- Detecting C compiler ABI info
+[0.465s] -- Detecting C compiler ABI info - done
+[0.465s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.465s] -- Detecting C compile features
+[0.465s] -- Detecting C compile features - done
+[0.465s] -- Detecting CXX compiler ABI info
+[0.465s] -- Detecting CXX compiler ABI info - done
+[0.465s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.465s] -- Detecting CXX compile features
+[0.465s] -- Detecting CXX compile features - done
+[0.465s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.465s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.465s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.465s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.465s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.465s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.465s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.465s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[0.465s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.525s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.683s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.885s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.896s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.897s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.913s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.913s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.913s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.913s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.925s] -- Found PythonExtra: .so  
+[1.009s] -- Configuring done
+[1.032s] -- Generating done
+[1.038s] -- Build files have been written to: /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs
+[1.042s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/yolov8_ros/yolov8_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs
+[1.043s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs -- -j28 -l28
+[1.068s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.071s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[1.073s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.077s] [  2%] Built target ament_cmake_python_symlink_yolov8_msgs
+[1.262s] running egg_info
+[1.263s] creating yolov8_msgs.egg-info
+[1.263s] writing yolov8_msgs.egg-info/PKG-INFO
+[1.263s] writing dependency_links to yolov8_msgs.egg-info/dependency_links.txt
+[1.263s] writing top-level names to yolov8_msgs.egg-info/top_level.txt
+[1.263s] writing manifest file 'yolov8_msgs.egg-info/SOURCES.txt'
+[1.265s] reading manifest file 'yolov8_msgs.egg-info/SOURCES.txt'
+[1.265s] writing manifest file 'yolov8_msgs.egg-info/SOURCES.txt'
+[1.288s] [  2%] Built target ament_cmake_python_build_yolov8_msgs_egg
+[1.345s] [  2%] Built target yolov8_msgs__rs
+[1.507s] [  2%] Built target yolov8_msgs__cpp
+[1.512s] [  3%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.513s] [  4%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.513s] [  5%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.527s] [  7%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/key_point2_d_array__functions.c.o[0m
+[1.527s] [  7%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/key_point3_d__functions.c.o[0m
+[1.528s] [  8%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/vector2__functions.c.o[0m
+[1.528s] [  8%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/bounding_box2_d__functions.c.o[0m
+[1.528s] [  9%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/point2_d__functions.c.o[0m
+[1.528s] [ 10%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/pose2_d__functions.c.o[0m
+[1.528s] [ 11%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/bounding_box3_d__functions.c.o[0m
+[1.529s] [ 12%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/detection__functions.c.o[0m
+[1.529s] [ 13%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/mask__functions.c.o[0m
+[1.529s] [ 13%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/key_point3_d_array__functions.c.o[0m
+[1.529s] [ 14%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/key_point2_d__functions.c.o[0m
+[1.530s] [ 15%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolov8_msgs/msg/detail/detection_array__functions.c.o[0m
+[1.565s] [ 16%] [32m[1mLinking C shared library libyolov8_msgs__rosidl_generator_c.so[0m
+[1.589s] [ 16%] Built target yolov8_msgs__rosidl_generator_c
+[1.596s] [ 17%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.596s] [ 18%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.596s] [ 19%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.809s] [ 21%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/key_point2_d_array__type_support.cpp.o[0m
+[1.810s] [ 21%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/detection__type_support.cpp.o[0m
+[1.810s] [ 21%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/key_point3_d__type_support.cpp.o[0m
+[1.810s] [ 23%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/point2_d__type_support.cpp.o[0m
+[1.810s] [ 23%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/vector2__type_support.cpp.o[0m
+[1.810s] [ 23%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/pose2_d__type_support.cpp.o[0m
+[1.810s] [ 25%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/bounding_box2_d__type_support.cpp.o[0m
+[1.810s] [ 25%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/bounding_box3_d__type_support.cpp.o[0m
+[1.810s] [ 26%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/mask__type_support.cpp.o[0m
+[1.810s] [ 27%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/key_point2_d__type_support.cpp.o[0m
+[1.811s] [ 28%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/key_point3_d_array__type_support.cpp.o[0m
+[1.811s] [ 29%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolov8_msgs/msg/detection_array__type_support.cpp.o[0m
+[1.857s] [ 31%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/point2_d__type_support.cpp.o[0m
+[1.857s] [ 31%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/bounding_box2_d__type_support.cpp.o[0m
+[1.857s] [ 32%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/vector2__type_support.cpp.o[0m
+[1.857s] [ 32%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/pose2_d__type_support.cpp.o[0m
+[1.857s] [ 34%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/mask__type_support.cpp.o[0m
+[1.857s] [ 34%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/bounding_box3_d__type_support.cpp.o[0m
+[1.857s] [ 35%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/key_point2_d_array__type_support.cpp.o[0m
+[1.857s] [ 36%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/key_point2_d__type_support.cpp.o[0m
+[1.861s] [ 36%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/key_point3_d__type_support.cpp.o[0m
+[1.864s] [ 37%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/key_point3_d_array__type_support.cpp.o[0m
+[1.864s] [ 38%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/detection_array__type_support.cpp.o[0m
+[1.870s] [ 39%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolov8_msgs/msg/detail/detection__type_support.cpp.o[0m
+[2.009s] [ 39%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/point2_d__type_support.cpp.o[0m
+[2.010s] [ 40%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/bounding_box2_d__type_support.cpp.o[0m
+[2.011s] [ 41%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/mask__type_support.cpp.o[0m
+[2.013s] [ 42%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/bounding_box3_d__type_support.cpp.o[0m
+[2.015s] [ 44%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/pose2_d__type_support.cpp.o[0m
+[2.015s] [ 43%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/vector2__type_support.cpp.o[0m
+[2.017s] [ 44%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/key_point2_d__type_support.cpp.o[0m
+[2.018s] [ 45%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/key_point2_d_array__type_support.cpp.o[0m
+[2.022s] [ 46%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/vector2__type_support.cpp.o[0m
+[2.023s] [ 47%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/point2_d__type_support.cpp.o[0m
+[2.024s] [ 48%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/key_point3_d__type_support.cpp.o[0m
+[2.024s] [ 49%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/key_point3_d_array__type_support.cpp.o[0m
+[2.034s] [ 49%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/pose2_d__type_support.cpp.o[0m
+[2.036s] [ 50%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/detection_array__type_support.cpp.o[0m
+[2.038s] [ 51%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolov8_msgs/msg/detection__type_support.cpp.o[0m
+[2.042s] [ 52%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/bounding_box3_d__type_support.cpp.o[0m
+[2.043s] [ 53%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/mask__type_support.cpp.o[0m
+[2.043s] [ 54%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/bounding_box2_d__type_support.cpp.o[0m
+[2.051s] [ 55%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/key_point2_d__type_support.cpp.o[0m
+[2.053s] [ 56%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/key_point2_d_array__type_support.cpp.o[0m
+[2.063s] [ 56%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/key_point3_d__type_support.cpp.o[0m
+[2.070s] [ 57%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/key_point3_d_array__type_support.cpp.o[0m
+[2.079s] [ 58%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/detection__type_support.cpp.o[0m
+[2.081s] [ 59%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolov8_msgs/msg/detail/dds_fastrtps/detection_array__type_support.cpp.o[0m
+[2.087s] [ 59%] [32m[1mLinking CXX shared library libyolov8_msgs__rosidl_typesupport_c.so[0m
+[2.101s] [ 60%] [32m[1mLinking CXX shared library libyolov8_msgs__rosidl_typesupport_cpp.so[0m
+[2.121s] [ 60%] Built target yolov8_msgs__rosidl_typesupport_c
+[2.130s] [ 60%] Built target yolov8_msgs__rosidl_typesupport_cpp
+[2.134s] [ 60%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/point2_d__type_support.c.o[0m
+[2.134s] [ 61%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/vector2__type_support.c.o[0m
+[2.138s] [ 62%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/pose2_d__type_support.c.o[0m
+[2.138s] [ 63%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/bounding_box2_d__type_support.c.o[0m
+[2.140s] [ 64%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/bounding_box3_d__type_support.c.o[0m
+[2.142s] [ 65%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/mask__type_support.c.o[0m
+[2.145s] [ 65%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/key_point2_d__type_support.c.o[0m
+[2.149s] [ 66%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/key_point2_d_array__type_support.c.o[0m
+[2.162s] [ 67%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/detection__type_support.c.o[0m
+[2.162s] [ 68%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/key_point3_d__type_support.c.o[0m
+[2.167s] [ 69%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/key_point3_d_array__type_support.c.o[0m
+[2.169s] [ 70%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolov8_msgs/msg/detail/detection_array__type_support.c.o[0m
+[2.184s] [ 74%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/pose2_d__type_support_c.cpp.o[0m
+[2.184s] [ 74%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/bounding_box3_d__type_support_c.cpp.o[0m
+[2.185s] [ 74%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/vector2__type_support_c.cpp.o[0m
+[2.189s] [ 74%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/bounding_box2_d__type_support_c.cpp.o[0m
+[2.189s] [ 75%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/mask__type_support_c.cpp.o[0m
+[2.189s] [ 75%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/point2_d__type_support_c.cpp.o[0m
+[2.189s] [ 76%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/key_point2_d_array__type_support_c.cpp.o[0m
+[2.189s] [ 76%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/key_point2_d__type_support_c.cpp.o[0m
+[2.189s] [ 77%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/key_point3_d__type_support_c.cpp.o[0m
+[2.191s] [ 78%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/key_point3_d_array__type_support_c.cpp.o[0m
+[2.200s] [ 79%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/detection__type_support_c.cpp.o[0m
+[2.203s] [ 80%] [32mBuilding CXX object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolov8_msgs/msg/detail/detection_array__type_support_c.cpp.o[0m
+[2.203s] [ 80%] [32m[1mLinking C shared library libyolov8_msgs__rosidl_typesupport_introspection_c.so[0m
+[2.259s] [ 80%] Built target yolov8_msgs__rosidl_typesupport_introspection_c
+[2.301s] [ 81%] [32m[1mLinking CXX shared library libyolov8_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[2.368s] [ 81%] Built target yolov8_msgs__rosidl_typesupport_introspection_cpp
+[2.453s] [ 82%] [32m[1mLinking CXX shared library libyolov8_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.459s] [ 82%] [32m[1mLinking CXX shared library libyolov8_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[2.499s] [ 82%] Built target yolov8_msgs__rosidl_typesupport_fastrtps_cpp
+[2.500s] [ 82%] Built target yolov8_msgs__rosidl_typesupport_fastrtps_c
+[2.512s] [ 82%] Built target yolov8_msgs
+[2.524s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.212s] [ 83%] Built target yolov8_msgs__py
+[3.227s] [ 85%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_key_point2_d_s.c.o[0m
+[3.227s] [ 85%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_key_point3_d_s.c.o[0m
+[3.227s] [ 85%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_key_point2_d_array_s.c.o[0m
+[3.227s] [ 86%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_key_point3_d_array_s.c.o[0m
+[3.227s] [ 87%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_detection_s.c.o[0m
+[3.227s] [ 88%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_detection_array_s.c.o[0m
+[3.228s] [ 89%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_point2_d_s.c.o[0m
+[3.228s] [ 90%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_vector2_s.c.o[0m
+[3.228s] [ 91%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_pose2_d_s.c.o[0m
+[3.228s] [ 91%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_bounding_box2_d_s.c.o[0m
+[3.228s] [ 93%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_mask_s.c.o[0m
+[3.228s] [ 93%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolov8_msgs/msg/_bounding_box3_d_s.c.o[0m
+[3.302s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/yolov8_msgs/libyolov8_msgs__rosidl_generator_py.so[0m
+[3.330s] [ 94%] Built target yolov8_msgs__rosidl_generator_py
+[3.341s] [ 95%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/yolov8_msgs/_yolov8_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.341s] [ 96%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/yolov8_msgs/_yolov8_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.343s] [ 97%] [32mBuilding C object CMakeFiles/yolov8_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/yolov8_msgs/_yolov8_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[3.402s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.402s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.403s] [100%] [32m[1mLinking C shared library rosidl_generator_py/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.424s] [100%] Built target yolov8_msgs__rosidl_typesupport_introspection_c__pyext
+[3.424s] [100%] Built target yolov8_msgs__rosidl_typesupport_fastrtps_c__pyext
+[3.430s] [100%] Built target yolov8_msgs__rosidl_typesupport_c__pyext
+[3.437s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs -- -j28 -l28
+[3.437s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs
+[3.443s] -- Install configuration: ""
+[3.443s] -- Execute custom install script
+[3.444s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/ament_index/resource_index/rosidl_interfaces/yolov8_msgs
+[3.450s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/bounding_box2_d.h
+[3.453s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/bounding_box3_d.h
+[3.458s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__functions.h
+[3.462s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__struct.h
+[3.466s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__type_support.h
+[3.471s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__functions.h
+[3.476s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__struct.h
+[3.480s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__type_support.h
+[3.485s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__functions.h
+[3.489s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__struct.h
+[3.493s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__type_support.h
+[3.498s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__functions.h
+[3.503s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__struct.h
+[3.508s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__type_support.h
+[3.512s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__functions.h
+[3.517s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__struct.h
+[3.522s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__type_support.h
+[3.527s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__functions.h
+[3.531s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__struct.h
+[3.535s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__type_support.h
+[3.539s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__functions.h
+[3.543s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__struct.h
+[3.547s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__type_support.h
+[3.551s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__functions.h
+[3.556s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__struct.h
+[3.561s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__type_support.h
+[3.565s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__functions.h
+[3.570s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__struct.h
+[3.574s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__type_support.h
+[3.578s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__functions.h
+[3.583s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__struct.h
+[3.588s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__type_support.h
+[3.592s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__functions.h
+[3.597s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__struct.h
+[3.602s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__type_support.h
+[3.606s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__functions.h
+[3.610s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__struct.h
+[3.615s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__type_support.h
+[3.620s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detection.h
+[3.625s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detection_array.h
+[3.630s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/key_point2_d.h
+[3.634s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/key_point2_d_array.h
+[3.638s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/key_point3_d.h
+[3.643s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/key_point3_d_array.h
+[3.648s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/mask.h
+[3.651s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/point2_d.h
+[3.655s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/pose2_d.h
+[3.659s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/rosidl_generator_c__visibility_control.h
+[3.663s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/vector2.h
+[3.668s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/environment/library_path.sh
+[3.673s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/environment/library_path.dsv
+[3.678s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_fastrtps_c.h
+[3.682s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__rosidl_typesupport_fastrtps_c.h
+[3.687s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__rosidl_typesupport_fastrtps_c.h
+[3.691s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__rosidl_typesupport_fastrtps_c.h
+[3.696s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__rosidl_typesupport_fastrtps_c.h
+[3.701s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__rosidl_typesupport_fastrtps_c.h
+[3.705s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__rosidl_typesupport_fastrtps_c.h
+[3.709s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__rosidl_typesupport_fastrtps_c.h
+[3.714s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__rosidl_typesupport_fastrtps_c.h
+[3.718s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__rosidl_typesupport_fastrtps_c.h
+[3.723s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__rosidl_typesupport_fastrtps_c.h
+[3.729s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__rosidl_typesupport_fastrtps_c.h
+[3.733s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.737s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_introspection_c.h
+[3.742s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__rosidl_typesupport_introspection_c.h
+[3.747s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__rosidl_typesupport_introspection_c.h
+[3.752s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__rosidl_typesupport_introspection_c.h
+[3.757s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__rosidl_typesupport_introspection_c.h
+[3.760s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__rosidl_typesupport_introspection_c.h
+[3.765s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__rosidl_typesupport_introspection_c.h
+[3.770s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__rosidl_typesupport_introspection_c.h
+[3.775s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__rosidl_typesupport_introspection_c.h
+[3.780s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__rosidl_typesupport_introspection_c.h
+[3.784s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__rosidl_typesupport_introspection_c.h
+[3.788s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__rosidl_typesupport_introspection_c.h
+[3.793s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.797s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/bounding_box2_d.hpp
+[3.801s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/bounding_box3_d.hpp
+[3.804s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__builder.hpp
+[3.809s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__struct.hpp
+[3.814s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__traits.hpp
+[3.820s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__type_support.hpp
+[3.823s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__builder.hpp
+[3.828s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__struct.hpp
+[3.831s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__traits.hpp
+[3.835s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__type_support.hpp
+[3.840s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__builder.hpp
+[3.844s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__struct.hpp
+[3.849s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__traits.hpp
+[3.853s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__type_support.hpp
+[3.857s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__builder.hpp
+[3.860s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__struct.hpp
+[3.864s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__traits.hpp
+[3.869s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__type_support.hpp
+[3.873s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__builder.hpp
+[3.877s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__struct.hpp
+[3.880s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__traits.hpp
+[3.884s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__type_support.hpp
+[3.888s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__builder.hpp
+[3.893s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__struct.hpp
+[3.898s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__traits.hpp
+[3.902s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__type_support.hpp
+[3.906s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__builder.hpp
+[3.911s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__struct.hpp
+[3.914s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__traits.hpp
+[3.918s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__type_support.hpp
+[3.923s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__builder.hpp
+[3.927s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__struct.hpp
+[3.931s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__traits.hpp
+[3.934s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__type_support.hpp
+[3.938s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__builder.hpp
+[3.942s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__struct.hpp
+[3.946s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__traits.hpp
+[3.950s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__type_support.hpp
+[3.955s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__builder.hpp
+[3.959s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__struct.hpp
+[3.962s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__traits.hpp
+[3.966s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__type_support.hpp
+[3.971s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__builder.hpp
+[3.975s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__struct.hpp
+[3.979s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__traits.hpp
+[3.983s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__type_support.hpp
+[3.988s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__builder.hpp
+[3.992s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__struct.hpp
+[3.996s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__traits.hpp
+[4.000s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__type_support.hpp
+[4.005s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detection.hpp
+[4.010s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detection_array.hpp
+[4.015s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/key_point2_d.hpp
+[4.019s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/key_point2_d_array.hpp
+[4.024s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/key_point3_d.hpp
+[4.029s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/key_point3_d_array.hpp
+[4.033s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/mask.hpp
+[4.038s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/point2_d.hpp
+[4.041s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/pose2_d.hpp
+[4.046s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.050s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/vector2.hpp
+[4.055s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[4.059s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__rosidl_typesupport_fastrtps_cpp.hpp
+[4.064s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__rosidl_typesupport_fastrtps_cpp.hpp
+[4.068s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__rosidl_typesupport_fastrtps_cpp.hpp
+[4.072s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[4.076s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__rosidl_typesupport_fastrtps_cpp.hpp
+[4.080s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__rosidl_typesupport_fastrtps_cpp.hpp
+[4.084s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__rosidl_typesupport_fastrtps_cpp.hpp
+[4.088s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__rosidl_typesupport_fastrtps_cpp.hpp
+[4.093s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[4.097s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[4.100s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__rosidl_typesupport_fastrtps_cpp.hpp
+[4.103s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.108s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_introspection_cpp.hpp
+[4.113s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/bounding_box3_d__rosidl_typesupport_introspection_cpp.hpp
+[4.118s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection__rosidl_typesupport_introspection_cpp.hpp
+[4.123s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/detection_array__rosidl_typesupport_introspection_cpp.hpp
+[4.127s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d__rosidl_typesupport_introspection_cpp.hpp
+[4.131s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point2_d_array__rosidl_typesupport_introspection_cpp.hpp
+[4.136s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d__rosidl_typesupport_introspection_cpp.hpp
+[4.140s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/key_point3_d_array__rosidl_typesupport_introspection_cpp.hpp
+[4.145s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/mask__rosidl_typesupport_introspection_cpp.hpp
+[4.150s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/point2_d__rosidl_typesupport_introspection_cpp.hpp
+[4.155s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/pose2_d__rosidl_typesupport_introspection_cpp.hpp
+[4.159s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/vector2__rosidl_typesupport_introspection_cpp.hpp
+[4.163s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/environment/pythonpath.sh
+[4.168s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/environment/pythonpath.dsv
+[4.173s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[4.178s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[4.182s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[4.187s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[4.192s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/__init__.py
+[4.196s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/_yolov8_msgs_s.ep.rosidl_typesupport_c.c
+[4.202s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/_yolov8_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.206s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/_yolov8_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[4.210s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/libyolov8_msgs__rosidl_generator_py.so
+[4.214s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/__init__.py
+[4.220s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_bounding_box2_d.py
+[4.224s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_bounding_box2_d_s.c
+[4.229s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_bounding_box3_d.py
+[4.234s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_bounding_box3_d_s.c
+[4.238s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_detection.py
+[4.243s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_detection_array.py
+[4.248s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_detection_array_s.c
+[4.252s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_detection_s.c
+[4.257s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point2_d.py
+[4.263s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point2_d_array.py
+[4.266s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point2_d_array_s.c
+[4.271s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point2_d_s.c
+[4.276s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point3_d.py
+[4.280s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point3_d_array.py
+[4.285s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point3_d_array_s.c
+[4.290s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point3_d_s.c
+[4.294s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_mask.py
+[4.298s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_mask_s.c
+[4.303s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_point2_d.py
+[4.307s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_point2_d_s.c
+[4.310s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_pose2_d.py
+[4.315s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_pose2_d_s.c
+[4.319s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_vector2.py
+[4.323s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_vector2_s.c
+[4.328s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.333s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.337s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.342s] -- Up-to-date symlink: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.342s] -- Up-to-date symlink: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.342s] -- Up-to-date symlink: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.342s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/ament_index/resource_index/rust_packages/yolov8_msgs
+[4.347s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/rust/Cargo.toml
+[4.351s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/rust/build.rs
+[4.355s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/rust/src/lib.rs
+[4.360s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/rust/src/msg.rs
+[4.364s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/rust/src/msg/rmw.rs
+[4.369s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Point2D.idl
+[4.372s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Vector2.idl
+[4.376s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Pose2D.idl
+[4.380s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/BoundingBox2D.idl
+[4.385s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/BoundingBox3D.idl
+[4.390s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Mask.idl
+[4.394s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/KeyPoint2D.idl
+[4.399s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/KeyPoint2DArray.idl
+[4.403s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/KeyPoint3D.idl
+[4.407s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/KeyPoint3DArray.idl
+[4.412s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Detection.idl
+[4.417s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/DetectionArray.idl
+[4.421s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Point2D.msg
+[4.426s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Vector2.msg
+[4.431s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Pose2D.msg
+[4.435s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/BoundingBox2D.msg
+[4.440s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/BoundingBox3D.msg
+[4.445s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Mask.msg
+[4.449s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/KeyPoint2D.msg
+[4.454s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/KeyPoint2DArray.msg
+[4.459s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/KeyPoint3D.msg
+[4.464s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/KeyPoint3DArray.msg
+[4.469s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Detection.msg
+[4.473s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/msg/DetectionArray.msg
+[4.476s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/ament_index/resource_index/package_run_dependencies/yolov8_msgs
+[4.481s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/ament_index/resource_index/parent_prefix_path/yolov8_msgs
+[4.486s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/environment/ament_prefix_path.sh
+[4.490s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/environment/ament_prefix_path.dsv
+[4.495s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/environment/path.sh
+[4.501s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/environment/path.dsv
+[4.504s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/local_setup.bash
+[4.509s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/local_setup.sh
+[4.514s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/local_setup.zsh
+[4.519s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/local_setup.dsv
+[4.525s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/package.dsv
+[4.530s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/ament_index/resource_index/packages/yolov8_msgs
+[4.534s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/rosidl_cmake-extras.cmake
+[4.539s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.543s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.548s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[4.553s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[4.558s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.562s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.567s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgsConfig.cmake
+[4.572s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgsConfig-version.cmake
+[4.576s] -- Symlinking: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/package.xml
+[4.581s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_generator_c.so
+[4.581s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_generator_c.so" to ""
+[4.581s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_fastrtps_c.so
+[4.581s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[4.581s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_introspection_c.so
+[4.582s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_introspection_c.so" to ""
+[4.582s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_c.so
+[4.582s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_c.so" to ""
+[4.582s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_fastrtps_cpp.so
+[4.582s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.582s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_introspection_cpp.so
+[4.582s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[4.582s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_cpp.so
+[4.582s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_cpp.so" to ""
+[4.603s] Listing '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs'...
+[4.603s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/__init__.py'...
+[4.604s] Listing '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/__init__.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_bounding_box2_d.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_bounding_box3_d.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_detection.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_detection_array.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point2_d.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point2_d_array.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point3_d.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_key_point3_d_array.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_mask.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_point2_d.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_pose2_d.py'...
+[4.604s] Compiling '/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/local/lib/python3.10/dist-packages/yolov8_msgs/msg/_vector2.py'...
+[4.606s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_generator_py.so
+[4.606s] -- Set runtime path of "/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_generator_py.so" to ""
+[4.606s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_generator_cExport.cmake
+[4.606s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_generator_cExport-noconfig.cmake
+[4.606s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_introspection_cExport.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_cExport.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_generator_cppExport.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_cppExport.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_generator_pyExport.cmake
+[4.607s] -- Installing: /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_generator_pyExport-noconfig.cmake
+[4.608s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs

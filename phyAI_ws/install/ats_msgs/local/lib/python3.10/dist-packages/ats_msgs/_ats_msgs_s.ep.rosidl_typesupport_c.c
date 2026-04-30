@@ -1,0 +1,1 @@
+/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_msgs/rosidl_generator_py/ats_msgs/_ats_msgs_s.ep.rosidl_typesupport_c.c

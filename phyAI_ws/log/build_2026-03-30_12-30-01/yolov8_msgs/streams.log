@@ -1,0 +1,21 @@
+[0.009s] Invoking command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/yolov8_ros/yolov8_msgs -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs
+[0.369s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.369s] -- Configuring incomplete, errors occurred!
+[0.369s] See also "/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs/CMakeFiles/CMakeOutput.log".
+[0.369s] Traceback (most recent call last):
+[0.369s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/package_templates/templates_2_cmake.py", line 21, in <module>
+[0.369s]     from ament_package.templates import get_environment_hook_template_path
+[0.369s] ModuleNotFoundError: No module named 'ament_package'
+[0.369s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/ament_cmake_package_templates-extras.cmake:41 (message):
+[0.369s]   execute_process(/usr/bin/python3
+[0.370s]   /opt/ros/humble/share/ament_cmake_core/cmake/package_templates/templates_2_cmake.py
+[0.370s]   /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs/ament_cmake_package_templates/templates.cmake)
+[0.370s]   returned error code 1
+[0.370s] Call Stack (most recent call first):
+[0.370s]   /opt/ros/humble/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)
+[0.370s]   /opt/ros/humble/share/ament_cmake/cmake/ament_cmake_export_dependencies-extras.cmake:15 (find_package)
+[0.370s]   /opt/ros/humble/share/ament_cmake/cmake/ament_cmakeConfig.cmake:41 (include)
+[0.370s]   CMakeLists.txt:5 (find_package)
+[0.370s] 
+[0.370s] [0m
+[0.377s] Invoked command in '/home/cmh/projects/SpotATS_ws~/phyAI_ws/build/yolov8_msgs' returned '1': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/cmh/projects/SpotATS_ws~/phyAI_ws/src/yolov8_ros/yolov8_msgs -DCMAKE_INSTALL_PREFIX=/home/cmh/projects/SpotATS_ws~/phyAI_ws/install/yolov8_msgs

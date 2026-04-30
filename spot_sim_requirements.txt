@@ -1,0 +1,22 @@
+Spot Simulation Package Requirements
+=================================
+
+OS
+- Ubuntu 22.04.5 LTS
+
+Python environment
+- conda env: env_isaaclab
+- Python: 3.11.15
+
+Conda freeze file
+- env_isaaclab_conda_freeze.yml
+
+Simulation scripts included
+- Spot_IsaacSim/lecture_example_code/lecture2/2-1-17_RGB_camera.py
+- Spot_IsaacSim/lecture_example_code/lecture2/2-1-20_depth_camera.py
+- Spot_IsaacSim/lecture_example_code/lecture3/2-2-4_IMU.py
+- Spot_IsaacSim/lecture_example_code/lecture3/2-2-8_lidar.py
+
+USD assets included
+- assets/spot.usd
+- assets/Real_Final.usd

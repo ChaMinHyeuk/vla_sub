@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+map_info_logger/__init__.py
+map_info_logger/map_info_logger.py
+map_info_logger.egg-info/PKG-INFO
+map_info_logger.egg-info/SOURCES.txt
+map_info_logger.egg-info/dependency_links.txt
+map_info_logger.egg-info/entry_points.txt
+map_info_logger.egg-info/requires.txt
+map_info_logger.egg-info/top_level.txt
+map_info_logger.egg-info/zip-safe
+resource/map_info_logger

@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating ats_system2.egg-info
+writing ats_system2.egg-info/PKG-INFO
+writing dependency_links to ats_system2.egg-info/dependency_links.txt
+writing entry points to ats_system2.egg-info/entry_points.txt
+writing requirements to ats_system2.egg-info/requires.txt
+writing top-level names to ats_system2.egg-info/top_level.txt
+writing manifest file 'ats_system2.egg-info/SOURCES.txt'
+reading manifest file 'ats_system2.egg-info/SOURCES.txt'
+writing manifest file 'ats_system2.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system2/lib/python3.10/site-packages/ats-system2.egg-link (link to .)
+Installing system2_node script to /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system2/lib/ats_system2
+
+Installed /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system2
+running symlink_data
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system2/share/ament_index
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system2/share/ament_index/resource_index
+creating /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system2/share/ament_index/resource_index/packages
+symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system2/resource/ats_system2 -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system2/share/ament_index/resource_index/packages
+symbolically linking /home/cmh/projects/SpotATS_ws~/phyAI_ws/build/ats_system2/package.xml -> /home/cmh/projects/SpotATS_ws~/phyAI_ws/install/ats_system2/share/ats_system2
